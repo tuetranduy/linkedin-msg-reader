@@ -68,8 +68,8 @@ docker image prune -f
 
 ## nginx Config
 
-- Config file: `nginx/linkedin.tuetran.dev.conf`
-- Deployed to VPS at `/etc/nginx/sites-available/linkedin.tuetran.dev`
+- Config file: `nginx/memory.tuetran.dev.conf`
+- Deployed to VPS at `/etc/nginx/sites-available/memory.tuetran.dev`
 - Symlinked to `/etc/nginx/sites-enabled/`
 - Always test before reload: `sudo nginx -t && sudo systemctl reload nginx`
 - Frontend proxied from nginx on port `3002`; nginx handles SSL termination

@@ -28,7 +28,7 @@
 - **Rooms**: Socket.io rooms named `room:${code}` for broadcast isolation
 - **CORS origins**:
   - `http://localhost:5173` – `http://localhost:5176` (dev)
-  - `https://linkedin.tuetran.dev` (prod)
+  - `https://memory.tuetran.dev` (prod)
 - Evidence: `server/src/index.ts`, `server/src/socket/auth.ts`, `server/src/socket/handlers.ts`
 
 ## Authentication & Security
@@ -62,9 +62,9 @@
 
 ### Nginx
 - **Dev container**: `nginx.conf` served as `default.conf` in frontend container
-- **VPS**: `nginx/linkedin.tuetran.dev.conf` — handles SSL termination, reverse proxy to containers
+- **VPS**: `nginx/memory.tuetran.dev.conf` — handles SSL termination, reverse proxy to containers
 - Proxies `/api/*` and `/socket.io/*` to backend container
-- Evidence: `nginx.conf`, `nginx/linkedin.tuetran.dev.conf`, `Dockerfile`
+- Evidence: `nginx.conf`, `nginx/memory.tuetran.dev.conf`, `Dockerfile`
 
 ### Docker
 - Two-service architecture: `frontend` (nginx) and `backend` (Node.js)

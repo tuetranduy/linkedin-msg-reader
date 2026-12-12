@@ -105,5 +105,5 @@
 
 ## Domain
 
-- Production: `https://linkedin.tuetran.dev`
-- Evidence: `server/src/index.ts` CORS list, `nginx/linkedin.tuetran.dev.conf`
+- Production: `https://memory.tuetran.dev`
+- Evidence: `server/src/index.ts` CORS list, `nginx/memory.tuetran.dev.conf`

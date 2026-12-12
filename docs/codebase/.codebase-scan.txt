@@ -46,7 +46,7 @@ index.html
 messages.csv
 mongo-init.js
 nginx
-nginx/linkedin.tuetran.dev.conf
+nginx/memory.tuetran.dev.conf
 nginx.conf
 package-lock.json
 package.json
@@ -329,7 +329,7 @@ df81bb5 feat: implement room creation via HTTP with retry logic and unique code 
    7 src/components/SearchBar.tsx
    6 nginx.conf
    6 docker-compose.prod.yml
-   6 nginx/linkedin.tuetran.dev.conf
+   6 nginx/memory.tuetran.dev.conf
    5 src/api/client.ts
    5 src/components/admin/UserManagement.tsx
    5 package-lock.json

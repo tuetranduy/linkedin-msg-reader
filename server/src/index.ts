@@ -28,7 +28,7 @@ const io = new Server(httpServer, {
             'http://localhost:5174',
             'http://localhost:5175',
             'http://localhost:5176',
-            'https://linkedin.tuetran.dev'
+            'https://memory.tuetran.dev'
         ],
         methods: ['GET', 'POST'],
         credentials: true

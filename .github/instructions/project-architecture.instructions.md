@@ -9,7 +9,7 @@ description: "Use when working on this project to understand the overall archite
 - **Frontend**: React 18 + TypeScript, Vite, Tailwind CSS, shadcn/ui components, Radix UI primitives, lucide-react icons
 - **Backend**: Node.js + Express, TypeScript, MongoDB (native driver), Socket.io, JWT auth, bcrypt
 - **Infra**: Docker + docker-compose, nginx reverse proxy, GitHub Actions for CI/CD
-- **Domain**: `linkedin.tuetran.dev`
+- **Domain**: `memory.tuetran.dev`
 
 ## Monorepo Layout
 
